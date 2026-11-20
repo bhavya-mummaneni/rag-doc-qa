@@ -1,0 +1,29 @@
+Sample HR Leave Policy (fictional company: Northwind Traders)
+Document version 3.1 — for demonstration purposes only.
+
+1. Annual Leave
+Full-time employees receive 20 days of paid annual leave per calendar year.
+Part-time employees receive annual leave on a pro-rata basis according to their
+contracted hours. Annual leave accrues monthly and may be carried over up to a
+maximum of 5 unused days into the next calendar year. Any unused leave above
+the carry-over limit is forfeited on January 31.
+
+2. Sick Leave
+Employees are entitled to 10 days of paid sick leave per year. A medical
+certificate is required for any absence longer than 3 consecutive working days.
+Sick leave does not carry over to the next year.
+
+3. Parental Leave
+Primary caregivers are entitled to 16 weeks of paid parental leave. Secondary
+caregivers are entitled to 2 weeks of paid parental leave. Parental leave must
+be taken within the first 12 months after the child's birth or adoption.
+
+4. Requesting Leave
+Leave requests must be submitted through the HR portal at least 10 business
+days in advance for annual leave. Requests are approved by the employee's
+direct manager. Emergency leave may be requested retroactively within 2
+business days of returning to work.
+
+5. Public Holidays
+The company observes 11 public holidays per year. Employees who are required
+to work on a public holiday receive one additional day of leave in lieu.

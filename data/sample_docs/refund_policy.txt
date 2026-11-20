@@ -1,0 +1,26 @@
+Sample Refund and Returns Policy (fictional retailer: Harbor & Pine Outfitters)
+Document version 1.8 — for demonstration purposes only.
+
+1. Return Window
+Items may be returned within 45 days of the purchase date for a full refund
+to the original payment method. Items returned after 45 days but within 90
+days are eligible for store credit only.
+
+2. Condition of Items
+Returned items must be unused and in their original packaging. Footwear may be
+returned only if it has not been worn outdoors. Swimwear and final-sale items
+cannot be returned.
+
+3. Refund Timing and Processing
+Refunds are processed within 5 business days of the returned item arriving at
+the warehouse. The customer receives an email confirmation when the refund is
+issued. Bank processing may add 3 to 5 business days before the funds appear.
+
+4. Exchanges
+Exchanges for a different size or color are free. The replacement item is
+shipped once the return label is scanned by the carrier.
+
+5. Damaged or Defective Items
+Items that arrive damaged or defective may be returned at any time within 1
+year of purchase. The company covers return shipping for damaged or defective
+items and offers a replacement or a full refund.

@@ -1,0 +1,28 @@
+Sample Business Travel and Expense Policy (fictional company: Northwind Traders)
+Document version 4.2 — for demonstration purposes only.
+
+1. Booking
+Flights and hotels for business travel must be booked through the company
+travel portal at least 14 days before departure whenever possible. Employees
+may fly economy class for flights under 6 hours; premium economy is permitted
+for flights of 6 hours or longer.
+
+2. Meal Allowance
+The daily meal allowance is $75 per day for domestic travel and $110 per day
+for international travel. Alcohol is not reimbursable. Itemized receipts are
+required for any meal expense over $25.
+
+3. Ground Transportation
+Rideshare and taxi fares are reimbursable for business purposes. A rental car
+requires prior approval from the employee's manager and is only approved when
+the total cost is lower than equivalent rideshare or taxi use.
+
+4. Expense Reports
+Expense reports must be submitted within 15 business days of returning from a
+trip. Reports submitted later than 30 business days after the trip are not
+reimbursed. Reimbursement is paid within 10 business days of report approval.
+
+5. Lodging
+The nightly hotel cap is $220 for most cities and $320 for high-cost cities
+including New York, San Francisco, and London. Stays with friends or family
+are compensated with a flat $50 per night lodging allowance.

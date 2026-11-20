@@ -1,0 +1,27 @@
+Sample Consumer Loan Policy (fictional lender: Meridian Community Bank)
+Document version 2.4 — for demonstration purposes only.
+
+1. Eligibility
+Applicants must be at least 18 years old and have a minimum credit score of
+640 to qualify for a personal loan. Applicants with a credit score of 720 or
+higher qualify for the lowest advertised interest rate tier.
+
+2. Loan Amounts and Terms
+Personal loans range from $1,000 to $50,000. Repayment terms are available in
+12, 24, 36, 48, or 60 month increments. Loans above $35,000 require proof of
+income covering at least the last two pay periods.
+
+3. Interest Rates
+Annual percentage rates (APR) range from 7.99% to 24.99% depending on credit
+score and repayment term. A 0.25 percentage point rate discount is applied
+when the borrower enrolls in automatic payments.
+
+4. Fees
+There is no origination fee. A late payment fee of $25 applies when a payment
+is more than 10 days past due. There is no prepayment penalty; borrowers may
+pay off the loan early at any time without charge.
+
+5. Application Review
+Most applications receive a decision within 2 business days. If additional
+documents are required, the applicant is notified by email and has 14 calendar
+days to provide them before the application is closed.

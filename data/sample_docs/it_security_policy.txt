@@ -1,0 +1,28 @@
+Sample IT Security Policy (fictional company: Northwind Traders)
+Document version 5.0 — for demonstration purposes only.
+
+1. Password Requirements
+Passwords must be at least 14 characters long and include a mix of uppercase
+letters, lowercase letters, numbers, and symbols. Passwords must be changed
+every 90 days and may not repeat any of the previous 12 passwords.
+
+2. Multi-Factor Authentication
+Multi-factor authentication (MFA) is mandatory for all remote access and for
+all administrator accounts. Employees must enroll in MFA within 7 days of
+their start date using the company authenticator application.
+
+3. Device Encryption
+All company laptops must have full-disk encryption enabled. Personal devices
+may not be used to access customer data. USB storage devices are blocked by
+default and require an exception approved by the security team.
+
+4. Incident Reporting
+Suspected security incidents must be reported to the security operations
+center within 1 hour of discovery by calling the internal hotline or using
+the incident reporting portal. Employees must not attempt to investigate a
+suspected breach on their own.
+
+5. Data Classification
+Data is classified as Public, Internal, Confidential, or Restricted.
+Restricted data may only be stored in approved encrypted repositories and may
+never be sent to a personal email account.
