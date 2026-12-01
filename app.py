@@ -8,8 +8,17 @@ for the local demo). Run `python -m src.ingest` first to build the index.
 """
 import streamlit as st
 
+from src import config
 from src.generate import generate_answer
 from src.retrieve import retrieve
+
+# On a fresh deploy (Streamlit Community Cloud, Hugging Face Spaces, ...)
+# there is no persisted index yet — build it once on first start.
+if not (config.INDEX_DIR / "index.faiss").exists():
+    from src import ingest
+
+    with st.spinner("Building the document index (first run only)..."):
+        ingest.main()
 
 st.set_page_config(page_title="RAG Document Q&A", page_icon="📄")
 st.title("📄 RAG Document Q&A")

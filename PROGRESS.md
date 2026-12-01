@@ -68,3 +68,31 @@ header-boilerplate sentences are excluded from answer candidates. Re-run:
 - Days 22–26: Docker, pytest suites, CI, live demo deployment.
 - Days 27–30: README polish with screenshots, demo links, add GitHub to
   resume/LinkedIn (LinkedIn edit needs Bhavya's approval).
+
+## 2026-11-20 — Published to GitHub
+Published at Bhavya's approval: https://github.com/bhavya-mummaneni/rag-doc-qa
+(public; description and topics set; pinned on her profile as the 4th pin,
+alongside the three case-study repos). GitHub CLI authorized via the device
+flow the same day, so future pushes (Project 2) can go straight from here.
+Full-profile audit done before publishing: profile, README, all three
+case-study repos, and the portfolio site checked line by line against the
+corrected master — no discrepancies found.
+
+## 2026-12-01 — Hardening (Days 22–26 of the portfolio plan)
+- **Tests:** pytest suite added (`tests/`, 14 tests) — ingestion/chunking,
+  the extractive answer composer, retrieval against a real FAISS index
+  built with deterministic fake embeddings (offline, no model download),
+  and the FastAPI contract. All 14 pass locally and in CI.
+- **Evaluation:** re-run recorded in `eval/RESULTS.md` — retrieval hit
+  rate @4: 15/15 (100%), answer phrase rate: 15/15 (100%). Run used the
+  FastEmbed (ONNX) fallback path (same all-MiniLM-L6-v2 model), as noted
+  in the results file.
+- **Docker:** `Dockerfile` (CPU-only PyTorch; index built on container
+  start) + `docker-compose.yml` (api on 8000, Streamlit UI on 8501) +
+  `.dockerignore`. No Docker daemon was available in the build sandbox,
+  so the image build is verified by CI's docker job instead.
+- **CI:** GitHub Actions workflow — pytest + Docker build on every push.
+- **Demo prep:** `app.py` now builds the index automatically on first
+  start when none exists, so a fresh hosted deploy just works.
+  `deploy/README.md` documents Streamlit Community Cloud and Hugging
+  Face Spaces; the only remaining step is the owner's account sign-in.
